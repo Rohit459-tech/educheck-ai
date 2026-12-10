@@ -1,0 +1,23 @@
+node_modules/
+__pycache__/
+*.pyc
+.env
+.env.txt
+database/*.db
+uploads/*
+!uploads/.gitkeep
+frontend/dist/
+.vite/
+
+# Database
+database/*.db
+database/*.sqlite
+database/*.sqlite3
+
+# Uploaded files
+uploads/*
+!uploads/.gitkeep
+
+# Python cache
+__pycache__/
+*.pyc

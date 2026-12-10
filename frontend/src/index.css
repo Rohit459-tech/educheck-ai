@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #f3efe6;
+  background-image: radial-gradient(rgba(28, 36, 48, 0.045) 0.7px, transparent 0.7px);
+  background-size: 16px 16px;
+  color: #1c2430;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+::selection {
+  background: #cde8e3;
+}
